@@ -1,0 +1,18 @@
+{
+  "id": "ancient_mod",
+  "name": "Ancient Mod",
+  "display_name": "Ancient Mod",
+  "author": [
+    "pawPatoes"
+  ],
+  "description": "Adds content that was originally scrapped for balatro",
+  "prefix": "anc",
+  "version": "1.0.0",
+  "priority": 0,
+  "main_file": "main.lua",
+  "badge_colour": "C69C6D",
+  "badge_text_colour": "FFFFFF",
+  "dependencies": [
+    "Steamodded (>=26.1002.0)"
+  ]
+}
